@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://3eu1p44o5b6jalkzpxi35zc861vl8h4la0smovlzwk647mt04z-h842232647.scf.usercontent.goog/0778ab13-19f7-48ae-bd8d-6d386b9d0cc0 -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImQ4ZWQ3YTU3YzkyMTgwYzk0YjI2MzE3ZjMzYjY5MWE4MWRlNzYzNTEiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjU0OTc0OTQ3MjM3Nzk1NTcwNiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiIzODhjZDQ3NDgxODYtSW50ZXJhY3RpdmVfTWFudWFsX0RldGFpbHNfVGFiLmh0bWwtMTE2In0sImV4cCI6MTc2NTg3MjM2OCwiaWF0IjoxNzY1ODY4NzY4LCJhbGciOiJSUzI1NiJ9.jfDjSYxWKclGNkJANGFhTdzgigQfIvwvLVym3OBNhADnxGG9L8aeaFQxmbidkVfD3AHRM1-v14Uwdp3jufUYgP4M-4zt9E4_X8jh8Uw5GGfIiG-BHEaAqXxhZUsk94_YGhv_LhDTFTCWOym3b4oF9Jb1uZHA8z-rcYBGkX8DVxginylpx64QsPHrLT5KVKENk8ZXEmHbEr2NJsDaRbJxOYNdNQ5OTp6Nov4nZEDeCKTb4hQaAeA2ophSbMe4dRs_BBc95geaV1Y2hGfOPPCkG2sJiwPH0iHQYD_99RhrZNg2wCP53vDBzL1hq_nlR6cLjJOx1xHxe10vDErCM8rrTg","388cd4748186-Interactive_Manual_Details_Tab.html-116")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือเชิงโต้ตอบ: การปรับปรุงแท็บรายละเอียด (Updating the Details Tab)</title>
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Sarabun', sans-serif; }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 400px; /* Limit chart width */
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 300px;
+        }
+        /* Custom Scrollbar for a cleaner look */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+        .field-highlight {
+            transition: all 0.2s;
+            cursor: pointer;
+        }
+        .field-highlight:hover {
+            border-color: #3b82f6;
+            background-color: #eff6ff;
+        }
+        .field-highlight.active {
+            border-color: #2563eb;
+            background-color: #dbeafe;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+        }
+    </style>
+    <!-- Chosen Palette: "Professional Enterprise" - Warm Gray Background (#f8fafc) with Corporate Blue Accents (#2563eb) for focus and clarity. -->
+    <!-- Application Structure Plan: 
+         The app is structured to simulate the software environment described in the manual.
+         1. Header: Sets the context and navigation path.
+         2. Interactive Simulator (The Core): A split view. Left side mimics the actual form UI. Right side is the "Instructor" panel. Clicking a field on the left updates the instructions on the right. This allows "learning by doing".
+         3. Logic Demos: Specific interactive buttons to demonstrate complex logic like "Template Selection" and "Equipment Removal" popups mentioned in the text.
+         4. Data Insight: A chart categorizing the fields to give a high-level mental model of the data being managed.
+         5. Footer: Quick links to related tasks.
+    -->
+    <!-- Visualization & Content Choices:
+         - Mock Form Grid: Chosen to replicate the visual layout of the PDF screenshot. Interacting with the replica is better than reading a static table.
+         - Chart.js Doughnut: Used to visualize the "Field Categories" (Identification vs. Financial vs. Status). This helps the user synthesize the purpose of the form beyond just a list of inputs.
+         - Dynamic Text Panels: Used for the "Field Descriptions" to keep the UI clean and prevent information overload.
+         - Modals: Custom HTML/CSS modals used to simulate the specific "Template" and "Equipment Delete" popups described in the report.
+    -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.right-0{right:0px}.top-0{top:0px}.top-24{top:6rem}.z-50{z-index:50}.mx-2{margin-left:0.5rem;margin-right:0.5rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mt-12{margin-top:3rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.min-h-\[250px\]{min-height:250px}.min-h-\[500px\]{min-height:500px}.w-6{width:1.5rem}.w-full{width:100%}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.flex-grow{flex-grow:1}.scale-100{--tw-scale-x:1;--tw-scale-y:1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-default{cursor:default}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.gap-x-6{column-gap:1.5rem}.gap-y-4{row-gap:1rem}.space-x-1 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.25rem * var(--tw-space-x-reverse));margin-left:calc(0.25rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-b{border-bottom-right-radius:0.25rem;border-bottom-left-radius:0.25rem}.rounded-t{border-top-left-radius:0.25rem;border-top-right-radius:0.25rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-t{border-top-width:1px}.border-t-2{border-top-width:2px}.border-blue-100{--tw-border-opacity:1;border-color:rgb(219 234 254 / var(--tw-border-opacity, 1))}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-blue-600{--tw-border-opacity:1;border-color:rgb(37 99 235 / var(--tw-border-opacity, 1))}.border-indigo-100{--tw-border-opacity:1;border-color:rgb(224 231 255 / var(--tw-border-opacity, 1))}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-yellow-100{--tw-border-opacity:1;border-color:rgb(254 249 195 / var(--tw-border-opacity, 1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-green-100{--tw-bg-opacity:1;background-color:rgb(220 252 231 / var(--tw-bg-opacity, 1))}.bg-indigo-100{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-red-100{--tw-bg-opacity:1;background-color:rgb(254 226 226 / var(--tw-bg-opacity, 1))}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-300{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-yellow-50{--tw-bg-opacity:1;background-color:rgb(254 252 232 / var(--tw-bg-opacity, 1))}.bg-opacity-50{--tw-bg-opacity:0.5}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-blue-600{--tw-gradient-from:#2563eb var(--tw-gradient-from-position);--tw-gradient-to:rgb(37 99 235 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-blue-500{--tw-gradient-to:#3b82f6 var(--tw-gradient-to-position)}.p-0{padding:0px}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-1{padding-bottom:0.25rem}.pb-2{padding-bottom:0.5rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-6xl{font-size:3.75rem;line-height:1}.text-\[10px\]{font-size:10px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.tracking-wider{letter-spacing:0.05em}.text-blue-500{--tw-text-opacity:1;color:rgb(59 130 246 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.text-blue-900{--tw-text-opacity:1;color:rgb(30 58 138 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-green-500{--tw-text-opacity:1;color:rgb(34 197 94 / var(--tw-text-opacity, 1))}.text-green-700{--tw-text-opacity:1;color:rgb(21 128 61 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-indigo-800{--tw-text-opacity:1;color:rgb(55 48 163 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-800{--tw-text-opacity:1;color:rgb(133 77 14 / var(--tw-text-opacity, 1))}.opacity-10{opacity:0.1}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:bg-blue-50:hover{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-100:hover{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.hover\:bg-red-200:hover{--tw-bg-opacity:1;background-color:rgb(254 202 202 / var(--tw-bg-opacity, 1))}.hover\:bg-red-700:hover{--tw-bg-opacity:1;background-color:rgb(185 28 28 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-300:hover{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:text-blue-600:hover{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:opacity-20{opacity:0.2}@media (min-width: 640px){.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width: 768px){.md\:flex{display:flex}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-4{grid-column:span 4 / span 4}.lg\:col-span-8{grid-column:span 8 / span 8}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Navbar / Breadcrumbs -->
+    <header class="bg-white shadow-sm border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="bg-blue-600 text-white p-2 rounded-lg font-bold text-lg">BASSnet</div>
+                <h1 class="text-xl font-bold text-slate-700">การปรับปรุงแท็บรายละเอียด (Details Tab)</h1>
+            </div>
+            <nav class="hidden md:flex text-sm text-slate-500">
+                <span>การบำรุงรักษา</span>
+                <span class="mx-2">&gt;</span>
+                <span>ส่วนประกอบ</span>
+                <span class="mx-2">&gt;</span>
+                <span class="font-semibold text-blue-600">แท็บรายละเอียด</span>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+
+        <!-- Intro Section -->
+        <section class="bg-white rounded-xl shadow-sm p-6 border border-slate-200">
+            <h2 class="text-2xl font-bold text-slate-800 mb-2">ภาพรวม</h2>
+            <p class="text-slate-600 leading-relaxed">
+                แท็บ <strong>รายละเอียด (Details)</strong> เป็นส่วนสำคัญสำหรับจัดเก็บข้อมูลการผลิตและรายละเอียดการติดตั้งของส่วนประกอบ 
+                หน้านี้จะช่วยให้คุณเข้าใจความหมายของแต่ละช่องข้อมูลและตรรกะการทำงานพิเศษของระบบผ่านแบบจำลองเชิงโต้ตอบด้านล่าง
+            </p>
+        </section>
+
+        <!-- Main Interactive Area: Split Screen -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            
+            <!-- Left Column: The Mock Interface -->
+            <div class="lg:col-span-8 space-y-4">
+                <div class="flex items-center justify-between">
+                    <h3 class="text-lg font-semibold text-slate-700 flex items-center gap-2">
+                        <span class="text-2xl">🖥️</span> แบบจำลองหน้าจอ (คลิกที่ช่องต่างๆ เพื่อดูคำอธิบาย)
+                    </h3>
+                    <div class="flex gap-2">
+                        <button onclick="openTemplateModal()" class="px-3 py-1.5 bg-indigo-50 text-indigo-600 text-sm font-medium rounded hover:bg-indigo-100 border border-indigo-200 transition">
+                            🗂️ จำลองปุ่ม Template
+                        </button>
+                    </div>
+                </div>
+
+                <!-- The Form Container -->
+                <div class="bg-slate-200 p-1 rounded-lg shadow-inner border border-slate-300 select-none">
+                    <!-- Tab Bar Simulation -->
+                    <div class="flex space-x-1 bg-slate-300 p-1 rounded-t text-sm mb-2 overflow-x-auto">
+                        <div class="bg-white px-4 py-1.5 rounded-t shadow-sm font-bold text-blue-700 border-t-2 border-blue-600 cursor-default">Details</div>
+                        <div class="bg-slate-200 px-4 py-1.5 text-slate-500 cursor-default">Sub Components</div>
+                        <div class="bg-slate-200 px-4 py-1.5 text-slate-500 cursor-default">Materials</div>
+                        <div class="bg-slate-200 px-4 py-1.5 text-slate-500 cursor-default">History</div>
+                    </div>
+
+                    <!-- Form Content -->
+                    <div class="bg-white p-6 rounded-b shadow-sm min-h-[500px] relative">
+                        
+                        <!-- Form Header -->
+                        <div class="grid grid-cols-1 gap-4 mb-6">
+                            <div id="field-name" class="field-highlight border rounded p-2 relative group" onclick="selectField(&#39;name&#39;)">
+                                <label class="text-xs font-bold text-slate-500 uppercase block mb-1">* Name:</label>
+                                <div class="text-slate-800 font-medium">Cargo pump 15</div>
+                            </div>
+                        </div>
+
+                        <!-- Form Grid -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-4">
+                            
+                            <!-- Column 1 -->
+                            <div class="space-y-4">
+                                <div id="field-equipment" class="field-highlight border rounded p-2 relative group bg-slate-50" onclick="selectField(&#39;equipment&#39;)">
+                                    <label class="text-xs font-bold text-slate-500 uppercase block mb-1">Equipment:</label>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-slate-400 italic text-sm">(ว่าง)</span>
+                                        <div class="flex gap-1">
+                                            <button class="text-xs bg-slate-200 px-1 rounded">...</button>
+                                            <button onclick="simulateEquipmentDelete(event)" class="text-xs bg-red-100 text-red-600 px-1 rounded hover:bg-red-200">X</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div id="field-maker" class="field-highlight border rounded p-2 relative" onclick="selectField(&#39;maker&#39;)">
+                                    <label class="text-xs font-bold text-slate-500 uppercase block mb-1">Maker:</label>
+                                    <div class="flex justify-between">
+                                        <span class="text-slate-800">FRANK MOHN AS</span>
+                                        <button class="text-xs bg-slate-200 px-1 rounded">...</button>
+                                    </div>
+                                </div>
+
+                                <div id="field-model" class="field-highlight border rounded p-2 relative" onclick="selectField(&#39;model&#39;)">
+                                    <label class="text-xs font-bold text-slate-500 uppercase block mb-1">Model:</label>
+                                    <div class="flex justify-between">
+                                        <span class="text-slate-800">S-Type 15</span>
+                                        <button class="text-xs bg-slate-200 px-1 rounded">...</button>
+                                    </div>
+                                </div>
+
+                                <div id="field-account" class="field-highlight border rounded p-2 relative" onclick="selectField(&#39;account&#39;)">
+                                    <label class="text-xs font-bold text-slate-500 uppercase block mb-1">Account:</label>
+                                    <div class="flex justify-between">
+                                        <span class="text-slate-400 italic text-sm">ค้นหาบัญชี...</span>
+                                        <button class="text-xs bg-slate-200 px-1 rounded">...</button>
+                                    </div>
+                                </div>
+
+                                <div id="field-hazardous" class="field-highlight border rounded p-2 relative" onclick="selectField(&#39;hazardous&#39;)">
+                                    <label class="text-xs font-bold text-slate-500 uppercase block mb-1">Hazardous:</label>
+                                    <div class="flex justify-between">
+                                        <span class="text-slate-800">None</span>
+                                        <button class="text-xs bg-slate-200 px-1 rounded">▼</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Column 2 -->
+                            <div class="space-y-4">
+                                <div id="field-makersno" class="field-highlight border rounded p-2 relative" onclick="selectField(&#39;makersno&#39;)">
+                                    <label class="text-xs font-bold text-slate-500 uppercase block mb-1">Maker's No:</label>
+                                    <div class="h-5"></div>
+                                </div>
+
+                                <div id="field-serial" class="field-highlight border rounded p-2 relative" onclick="selectField(&#39;serial&#39;)">
+                                    <label class="text-xs font-bold text-slate-500 uppercase block mb-1">Serial No:</label>
+                                    <div class="text-slate-800">66694</div>
+                                </div>
+
+                                <div id="field-drawing" class="field-highlight border rounded p-2 relative" onclick="selectField(&#39;drawing&#39;)">
+                                    <label class="text-xs font-bold text-slate-500 uppercase block mb-1">Drawing No:</label>
+                                    <div class="h-5"></div>
+                                </div>
+
+                                <div id="field-cost" class="field-highlight border rounded p-2 relative" onclick="selectField(&#39;cost&#39;)">
+                                    <label class="text-xs font-bold text-slate-500 uppercase block mb-1">Cost Center:</label>
+                                    <div class="h-5"></div>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-2">
+                                    <div id="field-price" class="field-highlight border rounded p-2 relative" onclick="selectField(&#39;price&#39;)">
+                                        <label class="text-xs font-bold text-slate-500 uppercase block mb-1">Price:</label>
+                                        <div class="text-slate-800">0.0000</div>
+                                    </div>
+                                    <div id="field-currency" class="field-highlight border rounded p-2 relative" onclick="selectField(&#39;currency&#39;)">
+                                        <label class="text-xs font-bold text-slate-500 uppercase block mb-1">Currency:</label>
+                                        <div class="text-slate-800">USD</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bottom Full Width -->
+                        <div class="mt-4 space-y-4">
+                            <div id="field-comments" class="field-highlight border rounded p-2 relative" onclick="selectField(&#39;comments&#39;)">
+                                <label class="text-xs font-bold text-slate-500 uppercase block mb-1">Comments:</label>
+                                <div class="text-slate-400 italic text-sm">กรอกข้อสังเกต...</div>
+                            </div>
+                            
+                            <!-- Tabs inside details -->
+                            <div class="border-t pt-4">
+                                <div class="flex gap-4 text-xs font-bold text-slate-500 mb-2">
+                                    <span class="text-blue-600 border-b-2 border-blue-600 pb-1">General</span>
+                                    <span>Installation</span>
+                                    <span>Description</span>
+                                </div>
+                                <div class="bg-slate-50 p-3 rounded border grid grid-cols-2 gap-4">
+                                    <div id="field-condition" class="field-highlight border bg-white rounded p-1" onclick="selectField(&#39;condition&#39;)">
+                                        <label class="text-[10px] text-slate-400 uppercase">Condition</label>
+                                        <div class="text-sm">Functional</div>
+                                    </div>
+                                    <div id="field-mfgdate" class="field-highlight border bg-white rounded p-1" onclick="selectField(&#39;mfgdate&#39;)">
+                                        <label class="text-[10px] text-slate-400 uppercase">Mfg Date</label>
+                                        <div class="text-sm">None</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <!-- Action Bar -->
+                    <div class="bg-slate-100 p-3 rounded-b border-t border-slate-300 flex justify-end gap-2">
+                        <button onclick="alert(&#39;บันทึกข้อมูลเรียบร้อย (จำลอง)&#39;)" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-1.5 rounded text-sm font-medium shadow-sm">บันทึก (Save)</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Context & Stats -->
+            <div class="lg:col-span-4 flex flex-col gap-6">
+                
+                <!-- Dynamic Info Panel -->
+                <div class="bg-blue-50 border border-blue-100 rounded-xl p-6 shadow-sm sticky top-24 transition-all duration-300 min-h-[250px] flex flex-col">
+                    <div class="flex items-center gap-2 mb-3">
+                        <span class="text-2xl" id="info-icon">💡</span>
+                        <h3 class="text-lg font-bold text-blue-900" id="info-title">คำแนะนำการใช้งาน</h3>
+                    </div>
+                    <div id="info-content" class="text-blue-800 text-sm leading-relaxed flex-grow">
+                        คลิกที่ช่องข้อมูลต่างๆ ในแบบจำลองทางด้านซ้ายเพื่อดูคำอธิบายและรายละเอียดการใช้งานของแต่ละฟิลด์ ข้อมูลจะปรากฏที่นี่
+                    </div>
+                    <div id="info-note" class="mt-4 pt-4 border-t border-blue-200 text-xs text-blue-600 italic hidden">
+                        <!-- Dynamic notes go here -->
+                    </div>
+                </div>
+
+                <!-- Data Analysis Chart -->
+                <div class="bg-white rounded-xl shadow-sm p-6 border border-slate-200">
+                    <h3 class="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4 text-center">โครงสร้างข้อมูลในแท็บนี้</h3>
+                    <div class="chart-container">
+                        <canvas id="fieldsChart" width="266" height="240" style="display: block; box-sizing: border-box; height: 300px; width: 333.5px;"></canvas>
+                    </div>
+                    <p class="text-xs text-center text-slate-500 mt-2">สัดส่วนประเภทข้อมูลที่คุณต้องจัดการ</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Logic Deep Dive: Templates & Equipment -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
+            <!-- Equipment Logic Card -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 relative overflow-hidden group">
+                <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition">
+                    <span class="text-6xl">⚙️</span>
+                </div>
+                <h3 class="text-lg font-bold text-slate-800 mb-2">ตรรกะ: อุปกรณ์ (Equipment)</h3>
+                <p class="text-sm text-slate-600 mb-4">ระบบมีตรรกะพิเศษเมื่อมีการจัดการช่อง "Equipment"</p>
+                <ul class="text-sm space-y-2 text-slate-700">
+                    <li class="flex items-start gap-2">
+                        <span class="text-green-500">✓</span>
+                        <span>เปิดใช้งานเฉพาะเมื่อระบบมีฟีเจอร์ <strong>Equipment Setup</strong></span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-red-500">⚠️</span>
+                        <span>การลบอุปกรณ์ที่เลือกจะเรียกหน้าต่าง <strong>Pop-up</strong> เตือนให้เก็บรายการที่เกี่ยวข้อง</span>
+                    </li>
+                </ul>
+                <div class="mt-4 bg-yellow-50 text-yellow-800 text-xs p-3 rounded border border-yellow-100">
+                    <strong>ลองดู:</strong> คลิกที่ปุ่ม <span class="bg-red-100 text-red-600 px-1 rounded">X</span> ในช่อง Equipment ด้านบนเพื่อดูการทำงาน
+                </div>
+            </div>
+
+            <!-- Template Logic Card -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 relative overflow-hidden group">
+                <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition">
+                    <span class="text-6xl">📑</span>
+                </div>
+                <h3 class="text-lg font-bold text-slate-800 mb-2">ตรรกะ: เทมเพลต (Template)</h3>
+                <p class="text-sm text-slate-600 mb-4">ฟิลด์ด้านล่างของหน้าจอจะเปลี่ยนไปตามเทมเพลตที่เลือก</p>
+                <ul class="text-sm space-y-2 text-slate-700">
+                    <li class="flex items-start gap-2">
+                        <span class="text-blue-500">ℹ️</span>
+                        <span>ค่าเริ่มต้น: <strong>Generic equipment account</strong></span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-blue-500">ℹ️</span>
+                        <span>สำหรับคอมเพรสเซอร์: เลือก <strong>Compressor template</strong></span>
+                    </li>
+                </ul>
+                <div class="mt-4 bg-indigo-50 text-indigo-800 text-xs p-3 rounded border border-indigo-100">
+                    <strong>ลองดู:</strong> คลิกปุ่ม <span class="bg-indigo-100 px-1 rounded">จำลองปุ่ม Template</span> ด้านบนเพื่อเปลี่ยนมุมมอง
+                </div>
+            </div>
+        </div>
+
+        <!-- Action Links Grid -->
+        <section class="mt-12">
+            <h2 class="text-xl font-bold text-slate-800 mb-6">ความช่วยเหลือ &amp; สิ่งที่คุณต้องการทำ (Help Actions)</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4" id="help-grid">
+                <!-- Javascript will populate this -->
+            <button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• สร้างส่วนประกอบหลักใหม่</button><button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• สร้างส่วนประกอบย่อยใหม่</button><button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• โอนย้ายส่วนประกอบย่อย</button><button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• ดูรายละเอียดประวัติการโอนย้าย</button><button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• ปรับปรุงแท็บส่วนประกอบย่อย</button><button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• ปรับปรุงแท็บตัวนับ</button><button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• ปรับปรุงแท็บวัสดุ</button><button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• ปรับปรุงแท็บใบสั่งงาน</button><button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• ใช้แท็บข้อบกพร่อง</button><button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• ใช้แท็บการสนทนา</button><button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• ดูแท็บประวัติ</button><button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• ดูรายละเอียดการเรียกร้อง</button><button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• ดูรายละเอียดเหตุการณ์</button><button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• ปรับปรุงแท็บงานที่กำหนดเวลา</button><button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• ปรับปรุงแท็บเอกสาร</button><button class="text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm">• ใช้แท็บงานประจำ</button></div>
+        </section>
+
+    </main>
+
+    <!-- Modal: Equipment Warning -->
+    <div id="equipment-modal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+        <div class="bg-white rounded-lg shadow-xl w-full max-w-md p-6 transform transition-all scale-100">
+            <div class="flex items-center gap-3 mb-4 text-red-600 border-b pb-2">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                <h3 class="font-bold text-lg">Equipment Removal Warning</h3>
+            </div>
+            <p class="text-sm text-slate-600 mb-4">
+                คุณกำลังจะลบอุปกรณ์ที่เชื่อมต่อ ระบบพบรายการที่เกี่ยวข้อง กรุณาเลือกรายการที่คุณต้องการ <strong>เก็บไว้ (Retain)</strong>:
+            </p>
+            <div class="space-y-2 bg-slate-50 p-4 rounded border mb-6 text-sm">
+                <label class="flex items-center gap-2 cursor-pointer">
+                    <input type="checkbox" class="rounded text-blue-600" checked="">
+                    <span>Schedule Jobs</span>
+                </label>
+                <label class="flex items-center gap-2 cursor-pointer">
+                    <input type="checkbox" class="rounded text-blue-600">
+                    <span>Materials</span>
+                </label>
+                <label class="flex items-center gap-2 cursor-pointer">
+                    <input type="checkbox" class="rounded text-blue-600">
+                    <span>Documents</span>
+                </label>
+            </div>
+            <div class="flex justify-end gap-3">
+                <button onclick="closeModal(&#39;equipment-modal&#39;)" class="px-4 py-2 bg-slate-200 text-slate-700 rounded hover:bg-slate-300">Cancel</button>
+                <button onclick="closeModal(&#39;equipment-modal&#39;); alert(&#39;ดำเนินการลบและเก็บข้อมูลที่เลือกแล้ว&#39;)" class="px-4 py-2 bg-red-600 text-white rounded hover:bg-red-700">OK, Remove</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Template Selection -->
+    <div id="template-modal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+        <div class="bg-white rounded-lg shadow-xl w-full max-w-sm p-0 overflow-hidden">
+            <div class="bg-gradient-to-r from-blue-600 to-blue-500 p-3 flex justify-between items-center text-white">
+                <span class="font-bold">Template Selection</span>
+                <button onclick="closeModal(&#39;template-modal&#39;)" class="hover:bg-blue-700 rounded p-1">✕</button>
+            </div>
+            <div class="p-0">
+                <div class="hover:bg-blue-50 p-3 cursor-pointer border-b transition flex justify-between items-center" onclick="selectTemplate(&#39;Generic&#39;)">
+                    <span>Generic equipment account</span>
+                    <span class="text-xs bg-green-100 text-green-700 px-2 py-0.5 rounded-full" id="badge-generic">Active</span>
+                </div>
+                <div class="hover:bg-blue-50 p-3 cursor-pointer transition flex justify-between items-center" onclick="selectTemplate(&#39;Compressor&#39;)">
+                    <span>Compressor</span>
+                    <span class="text-xs bg-gray-100 text-gray-500 px-2 py-0.5 rounded-full hidden" id="badge-compressor">Active</span>
+                </div>
+            </div>
+            <div class="bg-slate-50 p-3 flex justify-end border-t">
+                <button onclick="closeModal(&#39;template-modal&#39;)" class="px-3 py-1 bg-white border shadow-sm rounded text-sm hover:bg-slate-50">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // --- Data Store (Source Content) ---
+        const fieldsData = {
+            name: { title: "ชื่อ (Name)", desc: "ชื่อของส่วนประกอบ", icon: "🏷️" },
+            equipment: { 
+                title: "อุปกรณ์ (Equipment)", 
+                desc: "อุปกรณ์ที่เชื่อมต่อกับส่วนประกอบนี้ ใช้ฟังก์ชัน ค้นหา (Lookup) เพื่อเลือก รหัสอุปกรณ์", 
+                note: "หมายเหตุ: ช่องนี้จะเปิดใช้งานได้ก็ต่อเมื่อระบบของคุณมีฟีเจอร์การตั้งค่าอุปกรณ์ (Equipment Setup) เท่านั้น",
+                icon: "🔗" 
+            },
+            maker: { title: "ผู้ผลิต (Maker)", desc: "ผู้ผลิตส่วนประกอบ ใช้ฟังก์ชัน ค้นหา (Lookup) เพื่อเลือกรหัสผู้ผลิต", icon: "🏭" },
+            makersno: { title: "หมายเลขผู้ผลิต (Maker's No)", desc: "หมายเลขเฉพาะที่ระบุผู้ผลิตที่เจาะจง", icon: "🔢" },
+            model: { title: "รุ่น (Model)", desc: "ระบุรุ่นของส่วนประกอบ ตัวเลือกที่มีจะถูกกรองตามการเลือกในช่อง ผู้ผลิต (Maker)", icon: "⚙️" },
+            drawing: { title: "หมายเลขแบบ (Drawing No)", desc: "หมายเลขแบบของส่วนประกอบ", icon: "📐" },
+            serial: { title: "หมายเลขซีเรียล (Serial No.)", desc: "ระบุหมายเลขซีเรียลของส่วนประกอบ", icon: "🆔" },
+            account: { title: "บัญชี (Account)", desc: "ใช้ฟังก์ชัน ค้นหา (Lookup) เพื่อเลือกบัญชีที่ส่วนประกอบนี้เกี่ยวข้อง", icon: "📒" },
+            hazardous: { title: "อันตราย (Hazardous)", desc: "เลือกระดับความอันตรายของส่วนประกอบนี้ หากมี", icon: "☢️" },
+            cost: { title: "ศูนย์ต้นทุน (Cost Center)", desc: "กรอกศูนย์ต้นทุนที่จะใช้สำหรับส่วนประกอบนี้", icon: "💰" },
+            certificate: { title: "ใบรับรอง (Certificate)", desc: "ใช้ปุ่ม ค้นหา (Lookup) เพื่อเลือกใบรับรองที่เกี่ยวข้องกับส่วนประกอบนี้", icon: "📜" },
+            price: { title: "ราคา (Price)", desc: "กรอกราคาของส่วนประกอบ", icon: "💲" },
+            currency: { title: "สกุลเงิน (Currency)", desc: "กรอกสกุลเงินของราคาที่ระบุในช่อง 'ราคา' (Price)", icon: "💱" },
+            classref: { title: "อ้างอิงชั้นเรียน (Class Ref.)", desc: "ชั้นเรียนที่ส่วนประกอบนี้จัดอยู่ในนั้น", icon: "🏫" },
+            mfgdate: { title: "วันที่ผลิต (Mfg. Date)", desc: "วันที่ส่วนประกอบถูกผลิต", icon: "📅" },
+            criticality: { title: "ความสำคัญ (Criticality)", desc: "ระบุว่าส่วนประกอบนี้ทำหน้าที่สำคัญ (critical) หรือไม่สำคัญ (non-critical) บนเรือหรือไม่", icon: "🚨" },
+            usestatus: { title: "สถานะการใช้งาน (Use Status)", desc: "ระบุว่าส่วนประกอบนี้กำลังใช้งานอยู่ (in use), ไม่ได้ใช้งาน (not in use) หรือไม่ควรใช้งาน (not to be used)", icon: "🔋" },
+            comments: { title: "ข้อคิดเห็น (Comments)", desc: "กรอกข้อสังเกตใดๆ ที่เกี่ยวข้องกับส่วนประกอบนี้ หากมี", icon: "💬" },
+            condition: { title: "สภาพ (Condition)", desc: "ระบุสภาพปัจจุบันของอุปกรณ์ (เช่น ใช้งานได้, เสียหาย)", icon: "🩺" }
+        };
+
+        const helpActions = [
+            "สร้างส่วนประกอบหลักใหม่", "สร้างส่วนประกอบย่อยใหม่", "โอนย้ายส่วนประกอบย่อย", 
+            "ดูรายละเอียดประวัติการโอนย้าย", "ปรับปรุงแท็บส่วนประกอบย่อย", "ปรับปรุงแท็บตัวนับ",
+            "ปรับปรุงแท็บวัสดุ", "ปรับปรุงแท็บใบสั่งงาน", "ใช้แท็บข้อบกพร่อง", "ใช้แท็บการสนทนา",
+            "ดูแท็บประวัติ", "ดูรายละเอียดการเรียกร้อง", "ดูรายละเอียดเหตุการณ์", 
+            "ปรับปรุงแท็บงานที่กำหนดเวลา", "ปรับปรุงแท็บเอกสาร", "ใช้แท็บงานประจำ"
+        ];
+
+        // --- Interaction Logic ---
+
+        function selectField(fieldKey) {
+            // UI Update
+            document.querySelectorAll('.field-highlight').forEach(el => el.classList.remove('active'));
+            const element = document.getElementById(`field-${fieldKey}`);
+            if (element) element.classList.add('active');
+
+            // Info Panel Update
+            const info = fieldsData[fieldKey];
+            if (info) {
+                document.getElementById('info-title').innerText = info.title;
+                document.getElementById('info-content').innerText = info.desc;
+                document.getElementById('info-icon').innerText = info.icon;
+                
+                const noteEl = document.getElementById('info-note');
+                if (info.note) {
+                    noteEl.innerText = info.note;
+                    noteEl.classList.remove('hidden');
+                } else {
+                    noteEl.classList.add('hidden');
+                }
+            }
+        }
+
+        // --- Modal Logic ---
+        function simulateEquipmentDelete(e) {
+            e.stopPropagation(); // Prevent triggering parent click
+            document.getElementById('equipment-modal').classList.replace('hidden', 'flex');
+        }
+
+        function openTemplateModal() {
+            document.getElementById('template-modal').classList.replace('hidden', 'flex');
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).classList.replace('flex', 'hidden');
+        }
+
+        function selectTemplate(type) {
+            closeModal('template-modal');
+            const genericBadge = document.getElementById('badge-generic');
+            const compressorBadge = document.getElementById('badge-compressor');
+            const commentsField = document.getElementById('field-comments');
+            
+            if (type === 'Compressor') {
+                genericBadge.classList.add('hidden');
+                compressorBadge.classList.remove('hidden');
+                compressorBadge.classList.add('bg-green-100', 'text-green-700');
+                
+                // Simulate visual change in form
+                commentsField.querySelector('div').innerText = "[Compressor Template Fields Active] Pressure: 0 bar...";
+                commentsField.classList.add('bg-blue-50');
+                alert("เปลี่ยนเทมเพลตเป็น Compressor แล้ว: สังเกตการเปลี่ยนแปลงที่ช่องด้านล่าง (จำลอง)");
+            } else {
+                genericBadge.classList.remove('hidden');
+                compressorBadge.classList.add('hidden');
+                
+                commentsField.querySelector('div').innerText = "กรอกข้อสังเกต...";
+                commentsField.classList.remove('bg-blue-50');
+                alert("เปลี่ยนเทมเพลตเป็น Generic แล้ว");
+            }
+        }
+
+        // --- Initialization ---
+        document.addEventListener('DOMContentLoaded', () => {
+            // Populate Help Grid
+            const helpContainer = document.getElementById('help-grid');
+            helpActions.forEach(action => {
+                const btn = document.createElement('button');
+                btn.className = "text-left p-3 text-sm text-slate-600 bg-white border rounded hover:bg-slate-50 hover:text-blue-600 transition truncate shadow-sm";
+                btn.innerText = "• " + action;
+                helpContainer.appendChild(btn);
+            });
+
+            // Initialize Chart
+            const ctx = document.getElementById('fieldsChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['การระบุตัวตน (Name, Serial)', 'การเชื่อมต่อ (Equipment, Account)', 'การเงิน (Price, Cost)', 'สถานะ/อื่นๆ (Status, Comments)'],
+                    datasets: [{
+                        data: [5, 3, 3, 4], // Rough count of fields in each category
+                        backgroundColor: [
+                            '#3b82f6', // Blue
+                            '#8b5cf6', // Violet
+                            '#10b981', // Emerald
+                            '#f59e0b'  // Amber
+                        ],
+                        borderWidth: 0
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                font: { family: "'Sarabun', sans-serif", size: 10 },
+                                boxWidth: 10
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    return ' ' + context.label;
+                                }
+                            }
+                        }
+                    },
+                    cutout: '65%'
+                }
+            });
+        });
+
+    </script>
+
+</body></html>
